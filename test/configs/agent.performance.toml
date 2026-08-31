@@ -1,0 +1,4 @@
+[deepseek]
+api_key_file = "/run/aoa-secrets/deepseek.env"
+max_retries = 1
+worker_count = 3

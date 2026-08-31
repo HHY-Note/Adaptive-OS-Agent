@@ -1,0 +1,17 @@
+# Local credentials and machine-specific configuration
+*.env
+!.env.example
+**/configs/deepseek.env
+
+# Rust build artifacts
+**/target/
+
+# Generated benchmark and test output
+test/output/
+test/.local/
+test/**/__pycache__/
+**/*.pyc
+
+# Local editor and OS files
+.DS_Store
+*.swp

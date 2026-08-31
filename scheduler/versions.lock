@@ -1,0 +1,38 @@
+schema_version: 3
+
+compatibility:
+  sched_ext:
+    repository: https://github.com/sched-ext/scx.git
+    source: crates.io
+    scx_cargo: 1.0.25
+    scx_utils: 1.0.25
+    scx_stats: 1.0.20
+    integrity: scheduler/rust/Cargo.lock
+
+target:
+  distribution: openEuler 24.03 LTS-SP4
+  architecture: x86_64
+  kernel: 6.6.0-scx
+  template_sha256: f0ce5dab2fdb5c8eb7de515295c9967e10503f178f75cadcf7d02ec1ec530896
+
+toolchain:
+  clang: 17.0.6
+  llvm: 17.0.6
+  gcc: 12.3.1
+  rustc: 1.96.0
+  cargo: 1.96.0
+  libbpf: 1.6.0
+  bpftool: 7.6.0
+
+llm:
+  provider: DeepSeek
+  base_url: https://api.deepseek.com
+  default_model: deepseek-v4-flash
+  api_format: openai-compatible-chat-completions
+  credential_env: DEEPSEEK_API_KEY
+  documentation_checked: 2026-07-22
+
+policy:
+  allow_upstream_modifications: false
+  require_performance_campaign_on_update: true
+  forbid_committed_api_keys: true
